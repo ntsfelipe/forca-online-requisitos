@@ -1,19 +1,17 @@
-# Jogo da Forca Online — Requirements Elicitation
+# Jogo da Forca Online — Elicitação de Requisitos
 
-## 📌 Purpose
+## 📌 Objetivo
 
-This repository contains the requirements elicitation activity for an online hangman game, developed as part of a university assignment.
+Este repositório contém a atividade de elicitação de requisitos para um jogo da forca online, desenvolvida como parte de uma atividade universitária.
 
-## 📄 Requirements Document
+## 📄 Documento de Requisitos
 
-The requirements file can be accessed here:
+O arquivo de requisitos pode ser acessado aqui:
 
-- Requisitos_Forca.md
+* docs/Requisitos_Forca.md
 
-## 🚀 How to View
+## 🚀 Como Visualizar
 
-Open the `.md` file directly on GitLab or download it locally.
+Abra o arquivo `.md` diretamente no GitHub ou faça o download localmente.
 
-## 🔗 Repository Link
-
-[GitLab Repository](https://gitlab.com/SEU_USUARIO/forca-online-requisitos)
+## 🔗 Link do Repositório
